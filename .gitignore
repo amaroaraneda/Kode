@@ -40,3 +40,11 @@ next-env.d.ts
 /.wrangler/
 /outputs/
 /work/
+
+# local hosting configuration
+/.openai/
+
+# source assets already copied to public/
+/K.ico
+/mc.png
+/CV_Amaro_Araneda_Otero_.docx

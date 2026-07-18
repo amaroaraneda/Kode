@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { ContactForm } from "./ContactForm";
 
 const stack = [
   "React",
@@ -54,7 +54,7 @@ export default function Home() {
 
       <section className="hero" id="inicio" aria-labelledby="hero-title">
         <aside className="hero-meta" aria-label="Disponibilidad">
-          <p className="eyebrow">Ingeniería fullstack</p>
+          <p className="eyebrow">Desarrollo fullstack</p>
           <div className="availability">
             <span className="status-dot" aria-hidden="true" />
             Disponible para proyectos
@@ -72,7 +72,7 @@ export default function Home() {
           </h1>
           <div className="hero-intro">
             <p>
-              Soy <strong>Kode</strong>, ingeniero fullstack. Diseño y desarrollo
+              Soy <strong>Amaro Araneda</strong>, desarrollador fullstack. Diseño y desarrollo
               experiencias digitales donde frontend, backend y producto trabajan
               como un solo sistema.
             </p>
@@ -114,12 +114,11 @@ export default function Home() {
             <span />
             <p>mineralschile.com</p>
           </div>
-          <Image
+          <img
             src="/minerals-chile.png"
             alt="Vista del sitio corporativo Minerals Chile Concentrate"
             width={1600}
             height={900}
-            priority
           />
         </div>
 
@@ -127,23 +126,24 @@ export default function Home() {
           <p className="eyebrow">Sitio corporativo · Industria minera</p>
           <h2 id="project-title">Minerals Chile Concentrate</h2>
           <p>
-            Presencia digital para una compañía chilena con más de 40 años de
-            experiencia. El sitio comunica su operación, enfoque sostenible y
-            capacidad de exportación internacional con una experiencia clara y
-            confiable.
+            Concebí y desarrollé el sitio completo para una compañía chilena con
+            más de 40 años de experiencia. Definí la estructura, el lenguaje
+            visual y la implementación responsive para comunicar su operación,
+            enfoque sostenible y capacidad de exportación internacional con
+            claridad y confianza.
           </p>
           <dl className="project-facts">
             <div>
               <dt>Rol</dt>
-              <dd>Diseño &amp; desarrollo</dd>
+              <dd>Dirección, diseño y desarrollo integral</dd>
+            </div>
+            <div>
+              <dt>Alcance</dt>
+              <dd>Arquitectura · UI · Frontend · Lanzamiento</dd>
             </div>
             <div>
               <dt>Tecnología</dt>
-              <dd>React · Tailwind CSS</dd>
-            </div>
-            <div>
-              <dt>Entrega</dt>
-              <dd>Sitio responsive</dd>
+              <dd>React · Tailwind CSS · Responsive</dd>
             </div>
           </dl>
           <a
@@ -196,13 +196,50 @@ export default function Home() {
         <div className="footer-top">
           <p className="eyebrow">¿Tienes un proyecto?</p>
           <h2>Construyamos algo que valga la pena.</h2>
-          <a className="footer-email" href="mailto:kode.servicios@gmail.com">
-            kode.servicios@gmail.com <span aria-hidden="true">↗</span>
-          </a>
+          <div className="contact-layout">
+            <ContactForm />
+
+            <div className="contact-details">
+              <p className="contact-intro">
+                Cuéntame qué quieres construir. Revisaré tu mensaje y responderé
+                directamente con los próximos pasos.
+              </p>
+              <a className="footer-email" href="mailto:kode.servicios@gmail.com">
+                kode.servicios@gmail.com <span aria-hidden="true">↗</span>
+              </a>
+              <a className="cv-download" href="/CV-Amaro-Araneda.docx" download>
+                <span>Descargar CV</span>
+                <small>Formato Word · DOCX</small>
+                <b aria-hidden="true">↓</b>
+              </a>
+              <div className="social-links" aria-label="Perfiles profesionales">
+                <a
+                  href="https://github.com/Kode-Stack"
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="Visitar GitHub de Kode Stack"
+                >
+                  <span>GitHub</span>
+                  <small>@Kode-Stack</small>
+                  <b aria-hidden="true">↗</b>
+                </a>
+                <a
+                  href="https://www.linkedin.com/in/amaro-araneda/"
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="Visitar LinkedIn de Amaro Araneda"
+                >
+                  <span>LinkedIn</span>
+                  <small>Amaro Araneda</small>
+                  <b aria-hidden="true">↗</b>
+                </a>
+              </div>
+            </div>
+          </div>
         </div>
         <div className="footer-bottom">
           <a href="#inicio">Kode®</a>
-          <p>Ingeniería fullstack · Producto digital</p>
+          <p>Desarrollo fullstack · Producto digital</p>
           <p>Disponible para nuevos proyectos</p>
         </div>
       </footer>

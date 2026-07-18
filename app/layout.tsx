@@ -20,25 +20,25 @@ const cormorant = Cormorant_Garamond({
 });
 
 export const metadata: Metadata = {
-  title: "Kode — Ingeniero Fullstack",
+  title: "Kode — Desarrollador Fullstack",
   description:
-    "Portafolio de Kode: ingeniería fullstack, arquitectura frontend, soluciones backend y desarrollo de productos digitales.",
+    "Portafolio de Kode: desarrollo fullstack, arquitectura frontend, soluciones backend y creación de productos digitales.",
   icons: {
     icon: "/K.ico",
     shortcut: "/K.ico",
   },
   openGraph: {
-    title: "Kode — Ingeniero Fullstack",
+    title: "Kode — Desarrollador Fullstack",
     description: "Código que sostiene productos reales.",
     type: "website",
     locale: "es_CL",
-    images: [{ url: "/og.png", width: 1200, height: 630, alt: "Kode — Ingeniero Fullstack" }],
+    images: [{ url: "/og-desarrollador.png", width: 1200, height: 630, alt: "Kode — Desarrollador Fullstack" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Kode — Ingeniero Fullstack",
+    title: "Kode — Desarrollador Fullstack",
     description: "Código que sostiene productos reales.",
-    images: ["/og.png"],
+    images: ["/og-desarrollador.png"],
   },
 };
 
