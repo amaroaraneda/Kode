@@ -19,7 +19,12 @@ const cormorant = Cormorant_Garamond({
   style: ["normal", "italic"],
 });
 
+const siteUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL
+  ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+  : "http://localhost:3000";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: "Kode — Desarrollador Fullstack",
   description:
     "Portafolio de Kode: desarrollo fullstack, arquitectura frontend, soluciones backend y creación de productos digitales.",

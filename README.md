@@ -20,11 +20,11 @@ crear productos digitales claros, rápidos y mantenibles.
 - Next.js 16
 - TypeScript
 - Tailwind CSS 4
-- vinext y Vite
+- Next.js App Router
 
 ## Ejecución local
 
-Requiere Node.js `22.13.0` o superior.
+Requiere Node.js 22.
 
 ```bash
 npm install
