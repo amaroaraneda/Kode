@@ -1,63 +1,48 @@
-# Kode — Portafolio Fullstack
+# Amaro Araneda · Desarrollador Full Stack Junior
 
-Portafolio profesional de Amaro Araneda, desarrollador fullstack enfocado en
-crear productos digitales claros, rápidos y mantenibles.
+[Portafolio](https://kode-khaki.vercel.app) · [LinkedIn](https://www.linkedin.com/in/amaro-araneda/) · [CV en español](public/Amaro-Araneda.pdf) · [English CV](public/Amaro-Araneda-EN.pdf)
 
-![Vista social del portafolio](public/og-desarrollador.png)
+Desarrollo aplicaciones web y móviles en Santiago de Chile. Este repositorio contiene el código del portafolio y una selección de casos técnicos.
 
-## Características
+## Proyectos
 
-- Diseño editorial responsive en escala de grises.
-- Presentación de proyectos y responsabilidades técnicas.
-- Secciones de frontend, backend y desarrollo de producto.
-- Formulario que prepara una consulta en el cliente de correo del visitante.
-- Enlaces directos a GitHub, LinkedIn y descarga del CV.
-- Metadatos para vistas previas al compartir el sitio.
+- **Protego S.A.** Integración de un panel web y una aplicación móvil con NestJS y PostgreSQL. El caso explica cómo evitar registros duplicados al reintentar un envío. El código interno y los datos de la empresa quedan fuera de este repositorio.
+- **SOMOS FEA.** Tienda en React y Supabase. El portafolio describe una prueba de autorización del servidor dentro de un conjunto de 28 pruebas locales.
+- **[Minerals Chile Concentrate](https://mineralschile.com).** Sitio corporativo en React y TypeScript con carga diferida de siete páginas.
 
-## Tecnologías
+- **ATV Tenis.** El calendario de la galería usa tres torneos ficticios. Las capturas de Protego corresponden al entorno de demostración y Expo Web. SOMOS FEA se muestra en vista previa local.
 
-- React 19
-- Next.js 16
-- TypeScript
-- Tailwind CSS 4
-- Next.js App Router
+## Implementación
+
+Next.js 16 con App Router, React 19, TypeScript y CSS. La página se genera de forma estática. Los casos técnicos se despliegan con controles HTML nativos. Los iconos tecnológicos provienen de Simple Icons. La ilustración en SVG y las fuentes Geist e Instrument Serif se sirven con el sitio.
 
 ## Ejecución local
 
-Requiere Node.js 22.
+Con Node.js 22 y npm, ejecuta en orden
 
-```bash
-npm install
-npm run dev
-```
+    npm ci
+    npm run dev
 
-La aplicación estará disponible normalmente en
-[`http://localhost:3000`](http://localhost:3000).
+Abre [la versión en español](http://localhost:3000) o [la versión en inglés](http://localhost:3000/en). Para validar la entrega, ejecuta los siguientes comandos.
 
-## Compilación
+    npm run lint
+    npm run build
+    npm start
 
-```bash
-npm run build
-```
+Comprueba la navegación por teclado, los detalles de los dos casos y las descargas en ambos idiomas. El diagrama interactivo explica seis componentes del sistema de mantención. La galería de SOMOS FEA incluye componentes aislados con datos ficticios. Las pruebas citadas en los proyectos pertenecen a sus respectivos sistemas.
 
-## Proyecto destacado
+## Vista previa
 
-### Minerals Chile Concentrate
-
-Sitio corporativo desarrollado de forma integral, incluyendo arquitectura de
-información, dirección visual, diseño de interfaz, implementación responsive y
-lanzamiento.
-
-[Visitar Minerals Chile](https://mineralschile.com)
+![Portafolio de Amaro Araneda](preview.png)
 
 ## Contacto
 
-- [GitHub — amaroaraneda](https://github.com/amaroaraneda)
-- [LinkedIn — Amaro Araneda](https://www.linkedin.com/in/amaro-araneda/)
-- Correo: `kode.servicios@gmail.com`
+[am.aranedao@gmail.com](mailto:am.aranedao@gmail.com)
 
 ## Licencia
 
 El código de este portafolio se publica con fines de presentación profesional.
-El contenido, la identidad visual y los recursos de los proyectos pertenecen a
-sus respectivos propietarios.
+El contenido, la identidad visual y los recursos de los proyectos pertenecen a sus respectivos propietarios.
+
+
+
