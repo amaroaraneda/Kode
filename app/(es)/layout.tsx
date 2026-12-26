@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   alternates: { languages: { es: "/", en: "/en" } },
   title,
   description,
-  icons: { icon: "/favicon.svg" },
+  icons: { icon: (process.env.NEXT_PUBLIC_BASE_PATH || "") + "/favicon.svg" },
   openGraph: { title, description, locale: "es_CL", type: "website" },
   twitter: { card: "summary_large_image", title, description },
 };
