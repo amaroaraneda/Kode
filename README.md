@@ -1,5 +1,7 @@
 # Portafolio profesional · Amaro Araneda
 
+[![CI](https://github.com/amaroaraneda/Kode/actions/workflows/ci.yml/badge.svg)](https://github.com/amaroaraneda/Kode/actions/workflows/ci.yml)
+
 [Ver en Vercel (ES)](https://kode-khaki.vercel.app) · [English version](https://kode-khaki.vercel.app/en) · [GitHub Pages](https://amaroaraneda.github.io/Kode/) · [LinkedIn](https://www.linkedin.com/in/amaro-araneda/) · [CV Español](public/Amaro-Araneda.pdf) · [CV English](public/Amaro-Araneda-EN.pdf)
 
 Portafolio profesional bilingüe (español e inglés) de **Amaro Araneda**, Desarrollador Full Stack Junior en Santiago de Chile. Diseñado con una estética editorial inspirada en la cordillera de los Andes, enfocado en mostrar arquitectura, decisiones técnicas y casos reales.
@@ -20,7 +22,7 @@ Portafolio profesional bilingüe (español e inglés) de **Amaro Araneda**, Desa
 | Framework | Next.js 16 (App Router, exportación estática), React 19 |
 | Lenguaje y estilos | TypeScript, CSS personalizado, SVG interactivo |
 | Tipografía e íconos | Geist, Instrument Serif, Simple Icons |
-| Despliegue | Vercel, GitHub Pages |
+| CI/CD y despliegue | GitHub Actions (typecheck, lint, build y deploy), Vercel, GitHub Pages |
 
 ## Ejecución local
 
