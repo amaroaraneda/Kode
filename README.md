@@ -1,48 +1,51 @@
-# Amaro Araneda · Desarrollador Full Stack Junior
+# Portafolio profesional · Amaro Araneda
 
-[Portafolio](https://kode-khaki.vercel.app) · [LinkedIn](https://www.linkedin.com/in/amaro-araneda/) · [CV en español](public/Amaro-Araneda.pdf) · [English CV](public/Amaro-Araneda-EN.pdf)
+[Ver en Vercel (ES)](https://kode-khaki.vercel.app) · [English version](https://kode-khaki.vercel.app/en) · [GitHub Pages](https://amaroaraneda.github.io/Kode/) · [LinkedIn](https://www.linkedin.com/in/amaro-araneda/) · [CV Español](public/Amaro-Araneda.pdf) · [CV English](public/Amaro-Araneda-EN.pdf)
 
-Desarrollo aplicaciones web y móviles en Santiago de Chile. Este repositorio contiene el código del portafolio y una selección de casos técnicos.
+Portafolio profesional bilingüe (español e inglés) de **Amaro Araneda**, Desarrollador Full Stack Junior en Santiago de Chile. Diseñado con una estética editorial inspirada en la cordillera de los Andes, enfocado en mostrar arquitectura, decisiones técnicas y casos reales.
 
-## Proyectos
+![Portafolio de Amaro Araneda](public/og-desarrollador.png)
 
-- **Protego S.A.** Integración de un panel web y una aplicación móvil con NestJS y PostgreSQL. El caso explica cómo evitar registros duplicados al reintentar un envío. El código interno y los datos de la empresa quedan fuera de este repositorio.
-- **SOMOS FEA.** Tienda en React y Supabase. El portafolio describe una prueba de autorización del servidor dentro de un conjunto de 28 pruebas locales.
-- **[Minerals Chile Concentrate](https://mineralschile.com).** Sitio corporativo en React y TypeScript con carga diferida de siete páginas.
+## Qué incluye
 
-- **ATV Tenis.** El calendario de la galería usa tres torneos ficticios. Las capturas de Protego corresponden al entorno de demostración y Expo Web. SOMOS FEA se muestra en vista previa local.
+- **Caso técnico de Protego S.A.:** arquitectura interactiva de 6 componentes y 4 decisiones técnicas desplegables (prevención de registros duplicados, autenticación con Microsoft Entra ID, autorización por roles y almacenamiento de fotografías) sobre un sistema empresarial web + móvil con NestJS y PostgreSQL. El código y datos internos de la empresa quedan fuera de este repositorio.
+- **Proyectos seleccionados:** galerías interactivas y documentación técnica de **SOMOS FEA** (React + Supabase, 28 pruebas automatizadas), **Minerals Chile Concentrate** (sitio corporativo publicado en React + TypeScript) y **ATV Tenis** (JavaScript + PHP + MySQL).
+- **Soporte bilingüe y modo nocturno:** cambio de idioma ES/EN con descarga del CV correspondiente y tema claro/oscuro persistente.
+- **Doble despliegue automatizado:** el mismo código fuente se publica automáticamente desde `main` en **Vercel** y **GitHub Pages** (con soporte para ruta base `/Kode/`).
 
-## Implementación
+## Stack técnico
 
-Next.js 16 con App Router, React 19, TypeScript y CSS. La página se genera de forma estática. Los casos técnicos se despliegan con controles HTML nativos. Los iconos tecnológicos provienen de Simple Icons. La ilustración en SVG y las fuentes Geist e Instrument Serif se sirven con el sitio.
+| Capa | Tecnologías |
+| :--- | :--- |
+| Framework | Next.js 16 (App Router, exportación estática), React 19 |
+| Lenguaje y estilos | TypeScript, CSS personalizado, SVG interactivo |
+| Tipografía e íconos | Geist, Instrument Serif, Simple Icons |
+| Despliegue | Vercel, GitHub Pages |
 
 ## Ejecución local
 
-Con Node.js 22 y npm, ejecuta en orden
+Requisitos: Node.js 22+ y npm.
 
-    npm ci
-    npm run dev
+```bash
+npm ci
+npm run dev
+```
 
-Abre [la versión en español](http://localhost:3000) o [la versión en inglés](http://localhost:3000/en). Para validar la entrega, ejecuta los siguientes comandos.
+Abre [http://localhost:3000](http://localhost:3000) (español) o [http://localhost:3000/en](http://localhost:3000/en) (inglés).
 
-    npm run lint
-    npm run build
-    npm start
+Para validar lint y compilación estática:
 
-Comprueba la navegación por teclado, los detalles de los dos casos y las descargas en ambos idiomas. El diagrama interactivo explica seis componentes del sistema de mantención. La galería de SOMOS FEA incluye componentes aislados con datos ficticios. Las pruebas citadas en los proyectos pertenecen a sus respectivos sistemas.
-
-## Vista previa
-
-![Portafolio de Amaro Araneda](preview.png)
+```bash
+npm run lint
+npm run build
+```
 
 ## Contacto
 
-[am.aranedao@gmail.com](mailto:am.aranedao@gmail.com)
+- **Correo:** [am.aranedao@gmail.com](mailto:am.aranedao@gmail.com)
+- **LinkedIn:** [linkedin.com/in/amaro-araneda](https://www.linkedin.com/in/amaro-araneda/)
+- **GitHub:** [@amaroaraneda](https://github.com/amaroaraneda)
 
 ## Licencia
 
-El código de este portafolio se publica con fines de presentación profesional.
-El contenido, la identidad visual y los recursos de los proyectos pertenecen a sus respectivos propietarios.
-
-
-
+El código de este portafolio se publica con fines de presentación profesional. El contenido, la identidad visual y los recursos de los proyectos pertenecen a sus respectivos propietarios.
