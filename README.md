@@ -52,7 +52,7 @@ lanzamiento.
 
 ## Contacto
 
-- [GitHub — Kode-Stack](https://github.com/Kode-Stack)
+- [GitHub — amaroaraneda](https://github.com/amaroaraneda)
 - [LinkedIn — Amaro Araneda](https://www.linkedin.com/in/amaro-araneda/)
 - Correo: `kode.servicios@gmail.com`
 
