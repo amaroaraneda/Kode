@@ -214,13 +214,13 @@ export default function Home() {
               </a>
               <div className="social-links" aria-label="Perfiles profesionales">
                 <a
-                  href="https://github.com/Kode-Stack"
+                  href="https://github.com/amaroaraneda"
                   target="_blank"
                   rel="noreferrer"
                   aria-label="Visitar GitHub de Kode Stack"
                 >
                   <span>GitHub</span>
-                  <small>@Kode-Stack</small>
+                  <small>@amaroaraneda</small>
                   <b aria-hidden="true">↗</b>
                 </a>
                 <a
